@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Patterns – Pozor na triky</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">BEZ<span>TRIKŮ</span></a>
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Hlavní navigace">
+      <a class="active" href="index.html">Úvod</a>
+      <a href="cookies.html">Cookie peklo</a>
+      <a href="nabidka.html">Podezřelá nabídka</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">KLAMAVÉ DESIGNOVÉ VZORY</p>
+        <h1>Nenech se <span>nachytat.</span></h1>
+        <p>Některé weby ti chtějí pomoct, jiné tě nenápadně tlačí tam, kam potřebují. Poznej dark patterns a vyzkoušej si je bez rizika.</p>
+        <a class="btn btn-primary" href="#ukazky">Vyzkoušet ukázky →</a>
+      </div>
+
+      <div class="box fake-box">
+        <p class="tag">SUPER-VYHODNE.CZ</p>
+        <h2>Gratulujeme!</h2>
+        <p>Právě jste vyhráli možnost vyhrát další možnost.</p>
+        <a class="btn btn-primary" href="nabidka.html">CHCI TO HNED!</a>
+        <small>Odmítnout a zůstat obyčejný člověk</small>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">CO TO JE A PROČ TO VZNIKÁ</p>
+      <h2>Jak fungují dark patterns</h2>
+      <p>Dark patterns jsou triky v rozhraní webů a aplikací, které mají uživatele přimět k nákupu, registraci nebo sdílení údajů. Firmy je používají pro vyšší konverze – často přes spěch, pocit viny nebo složité hledání odmítnutí.</p>
+
+      <div class="grid-3">
+        <article class="box">
+          <h3>Falešný spěch</h3>
+          <p>Odpočty a hlášky o posledních kusech nutí rozhodovat se bez rozmyslu.</p>
+        </article>
+        <article class="box">
+          <h3>Skryté odmítnutí</h3>
+          <p>Souhlas je na ráně, zatímco odmítnutí je schované v podmenu nebo drobném textu.</p>
+        </article>
+        <article class="box">
+          <h3>Confirmshaming</h3>
+          <p>Tlačítko pro odmítnutí zní tak, aby v tobě vzbudilo pocit, že děláš chybu.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="ukazky">
+      <p class="eyebrow">INTERAKTIVNÍ UKÁZKY</p>
+      <h2>Vyzkoušej si pasti na vlastní kůži</h2>
+      <p>Žádné reálné platby ani odesílání dat – vše je jen simulace.</p>
+
+      <div class="grid-2">
+        <a class="box card-link" href="cookies.html">
+          <p class="eyebrow">UKÁZKA 01</p>
+          <h3>Cookie peklo</h3>
+          <p>Zjisti, jak web schovává odmítnutí cookies do nastavení.</p>
+          <span class="link-text">Otevřít ukázku →</span>
+        </a>
+        <a class="box card-link" href="nabidka.html">
+          <p class="eyebrow">UKÁZKA 02</p>
+          <h3>Podezřelá nabídka</h3>
+          <p>Odpočet, „poslední 2 kusy“ a manipulativní odmítnutí.</p>
+          <span class="link-text">Otevřít ukázku →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>BEZ TRIKŮ</strong> – školní projekt o dark patterns. Autor: Patrik Mikolin.</p>
+    <button type="button" class="link-btn" id="fake-terms">Falešné podmínky používání</button>
+  </footer>
+</body>
+</html>

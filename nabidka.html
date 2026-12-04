@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podezřelá nabídka – Bez triků</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">BEZ<span>TRIKŮ</span></a>
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Hlavní navigace">
+      <a href="index.html">Úvod</a>
+      <a href="cookies.html">Cookie peklo</a>
+      <a class="active" href="nabidka.html">Podezřelá nabídka</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section section-soft">
+      <p class="eyebrow">UKÁZKA 02 · FALEŠNÁ URGENTNOST</p>
+      <h1>Poslední <span>2 kusy!</span></h1>
+      <p>Čas běží, sleva je obrovská a odmítnutí tě má přimět cítit se provinile.</p>
+    </section>
+
+    <section class="section">
+      <div class="grid-2">
+        <div class="box demo-box">
+          <span class="tag">SLEVA 90 %</span>
+          <h2>Super Sluchátka X1</h2>
+          <p class="price"><del>4 999 Kč</del> <strong>499 Kč</strong></p>
+          <p class="warning">Zbývají poslední 2 kusy! Akce končí za <strong id="countdown">02:00</strong></p>
+          <button type="button" class="btn btn-primary full-btn" id="buy-button">Koupit hned</button>
+          <button type="button" class="shame-btn" id="decline-button">Ne, chci zůstat chudý a bez slevy</button>
+          <p class="result-msg" id="offer-result" aria-live="polite"></p>
+        </div>
+
+        <aside class="box">
+          <h3>Co tu působí jako trik</h3>
+          <ul class="clean-list">
+            <li><strong>Odpočet času:</strong> vytváří falešný tlak, že nabídka hned zmizí.</li>
+            <li><strong>Málo kusů skladem:</strong> vyvolává strach, že propásneš výhodný kup.</li>
+            <li><strong>Confirmshaming:</strong> odmítnutí je napsané ironicky a jízlivě.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <h2>Jak se nenechat nachytat</h2>
+      <p>Odpočty na e-shopech se často po obnovení stránky resetují a „sleva“ bývá trvalá. Před nákupem si vždy rozmysli, jestli věc opravdu potřebuješ.</p>
+      <a class="link-text" href="index.html">← Zpět na úvod</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>BEZ TRIKŮ</strong> – simulace manipulativní nabídky. Autor: Patrik Mikolin.</p>
+    <button type="button" class="link-btn" id="fake-terms">Falešné podmínky používání</button>
+  </footer>
+</body>
+</html>

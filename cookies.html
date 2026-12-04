@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie peklo – Bez triků</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">BEZ<span>TRIKŮ</span></a>
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Hlavní navigace">
+      <a href="index.html">Úvod</a>
+      <a class="active" href="cookies.html">Cookie peklo</a>
+      <a href="nabidka.html">Podezřelá nabídka</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section section-soft">
+      <p class="eyebrow">UKÁZKA 01 · COOKIE BANNER</p>
+      <h1>Cookie <span>peklo</span></h1>
+      <p>Přijmout vše jde jedním klikem, ale odmítnutí je schované v nastavení.</p>
+    </section>
+
+    <section class="section">
+      <div class="box demo-box">
+        <p class="eyebrow">SOUKROMÍ</p>
+        <h2>Chceme si uložit cookies</h2>
+        <p>Pomůžou nám s reklamou, statistikami i tím, abychom věděli, kdy se vracíš.</p>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="accept-cookies">Přijmout vše</button>
+          <button type="button" class="btn btn-secondary" id="settings-cookies">Nastavení</button>
+        </div>
+
+        <div class="settings-panel" id="settings-panel" hidden>
+          <div class="settings-head">
+            <h3>Nastavení cookies</h3>
+            <button type="button" class="close-btn" id="close-settings" aria-label="Zavřít nastavení">×</button>
+          </div>
+          <label class="check-row">
+            <span>Nezbytné (vždy zapnuto)</span>
+            <input type="checkbox" checked disabled>
+          </label>
+          <label class="check-row">
+            <span>Analytické</span>
+            <input type="checkbox" class="optional-cookie">
+          </label>
+          <label class="check-row">
+            <span>Reklamní</span>
+            <input type="checkbox" class="optional-cookie">
+          </label>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" id="reject-cookies">Odmítnout volitelné</button>
+            <button type="button" class="btn btn-primary" id="save-cookies">Uložit výběr</button>
+          </div>
+        </div>
+
+        <p class="result-msg" id="cookie-result" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <h2>Proč je to klamavé?</h2>
+      <p>Když není tlačítko „Odmítnout“ na stejné úrovni jako „Přijmout vše“, mnoho lidí to vzdá a klikne na souhlas jen proto, aby se zbavilo banneru.</p>
+      <a class="link-text" href="nabidka.html">Pokračovat na druhou ukázku →</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>BEZ TRIKŮ</strong> – simulace cookie lišty. Autor: Patrik Mikolin.</p>
+    <button type="button" class="link-btn" id="fake-terms">Falešné podmínky používání</button>
+  </footer>
+</body>
+</html>
